@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 400" width="1100" height="400" font-family="'Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<g fill="none" stroke="#24478f" stroke-linecap="round">
+<path d="M620 268 C620 40 110 40 110 262" stroke-width="13" stroke-opacity=".9"/>
+<path d="M620 268 C620 120 280 120 280 262" stroke-width="4" stroke-opacity=".5"/>
+<path d="M620 268 C620 175 450 175 450 262" stroke-width="2.5" stroke-opacity=".45"/>
+<path d="M620 268 C590 205 650 205 632 262" stroke-width="3" stroke-opacity=".45"/>
+<path d="M620 268 C620 170 805 170 805 262" stroke-width="3" stroke-opacity=".45"/>
+<path d="M620 268 C620 100 985 100 985 262" stroke-width="6" stroke-opacity=".6"/>
+</g>
+<g font-size="27" text-anchor="middle">
+<g fill="#eef3fb" stroke="#b9c8e6" stroke-width="2"><rect x="30" y="270" width="160" height="64" rx="12"/><rect x="205" y="270" width="150" height="64" rx="12"/><rect x="370" y="270" width="160" height="64" rx="12"/><rect x="730" y="270" width="150" height="64" rx="12"/><rect x="895" y="270" width="180" height="64" rx="12"/></g>
+<rect x="545" y="270" width="160" height="64" rx="12" fill="#24478f"/>
+<g fill="#1f2937"><text x="110" y="311">고양이가</text><text x="280" y="311">우유를</text><text x="450" y="311">마셨다.</text><text x="805" y="311">배가</text><text x="985" y="311">불렀다.</text></g>
+<text x="625" y="311" fill="#fff" font-weight="700">그것은</text></g>
+<text x="550" y="378" font-size="22" text-anchor="middle" fill="#5b6472">선이 굵을수록 ‘그것은’이 그 단어를 더 많이 참고한다 (설명을 위한 예시)</text>
+</svg>
