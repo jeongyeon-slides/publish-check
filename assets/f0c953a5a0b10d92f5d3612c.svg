@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1152" height="408" viewBox="0 0 1152 408" font-family="Helvetica, Arial, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif">
+<text x="0" y="40" font-size="20" fill="#23262d" text-anchor="start" font-weight="bold">1번째</text>
+<text x="74" y="40" font-size="18" fill="#5b606a" text-anchor="start" font-weight="normal">후보 15개</text>
+<rect x="168" y="6" width="46" height="54" rx="5" fill="#e4ebf7" stroke="#23478b"/>
+<text x="191.0" y="40.0" font-size="20" fill="#23262d" text-anchor="middle" font-weight="normal">3</text>
+<rect x="218" y="6" width="46" height="54" rx="5" fill="#e4ebf7" stroke="#23478b"/>
+<text x="241.0" y="40.0" font-size="20" fill="#23262d" text-anchor="middle" font-weight="normal">7</text>
+<rect x="268" y="6" width="46" height="54" rx="5" fill="#e4ebf7" stroke="#23478b"/>
+<text x="291.0" y="40.0" font-size="20" fill="#23262d" text-anchor="middle" font-weight="normal">12</text>
+<rect x="318" y="6" width="46" height="54" rx="5" fill="#e4ebf7" stroke="#23478b"/>
+<text x="341.0" y="40.0" font-size="20" fill="#23262d" text-anchor="middle" font-weight="normal">18</text>
+<rect x="368" y="6" width="46" height="54" rx="5" fill="#e4ebf7" stroke="#23478b"/>
+<text x="391.0" y="40.0" font-size="20" fill="#23262d" text-anchor="middle" font-weight="normal">21</text>
+<rect x="418" y="6" width="46" height="54" rx="5" fill="#e4ebf7" stroke="#23478b"/>
+<text x="441.0" y="40.0" font-size="20" fill="#23262d" text-anchor="middle" font-weight="normal">26</text>
+<rect x="468" y="6" width="46" height="54" rx="5" fill="#e4ebf7" stroke="#23478b"/>
+<text x="491.0" y="40.0" font-size="20" fill="#23262d" text-anchor="middle" font-weight="normal">33</text>
+<rect x="518" y="6" width="46" height="54" rx="5" fill="#b4532a" stroke="#b4532a"/>
+<text x="541.0" y="40.0" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="bold">40</text>
+<rect x="568" y="6" width="46" height="54" rx="5" fill="#e4ebf7" stroke="#23478b"/>
+<text x="591.0" y="40.0" font-size="20" fill="#23262d" text-anchor="middle" font-weight="normal">47</text>
+<rect x="618" y="6" width="46" height="54" rx="5" fill="#e4ebf7" stroke="#23478b"/>
+<text x="641.0" y="40.0" font-size="20" fill="#23262d" text-anchor="middle" font-weight="normal">52</text>
+<rect x="668" y="6" width="46" height="54" rx="5" fill="#e4ebf7" stroke="#23478b"/>
+<text x="691.0" y="40.0" font-size="20" fill="#23262d" text-anchor="middle" font-weight="normal">58</text>
+<rect x="718" y="6" width="46" height="54" rx="5" fill="#e4ebf7" stroke="#23478b"/>
+<text x="741.0" y="40.0" font-size="20" fill="#23262d" text-anchor="middle" font-weight="normal">64</text>
+<rect x="768" y="6" width="46" height="54" rx="5" fill="#e4ebf7" stroke="#23478b"/>
+<text x="791.0" y="40.0" font-size="20" fill="#23262d" text-anchor="middle" font-weight="normal">71</text>
+<rect x="818" y="6" width="46" height="54" rx="5" fill="#e4ebf7" stroke="#23478b"/>
+<text x="841.0" y="40.0" font-size="20" fill="#23262d" text-anchor="middle" font-weight="normal">79</text>
+<rect x="868" y="6" width="46" height="54" rx="5" fill="#e4ebf7" stroke="#23478b"/>
+<text x="891.0" y="40.0" font-size="20" fill="#23262d" text-anchor="middle" font-weight="normal">85</text>
+<text x="936" y="40" font-size="20" fill="#23262d" text-anchor="start" font-weight="normal">40 &lt; 58 → 오른쪽으로</text>
+<text x="0" y="126" font-size="20" fill="#23262d" text-anchor="start" font-weight="bold">2번째</text>
+<text x="74" y="126" font-size="18" fill="#5b606a" text-anchor="start" font-weight="normal">후보 7개</text>
+<rect x="168" y="92" width="46" height="54" rx="5" fill="#ffffff" stroke="#d9dce1"/>
+<text x="191.0" y="126.0" font-size="20" fill="#a3a8b0" text-anchor="middle" font-weight="normal">3</text>
+<rect x="218" y="92" width="46" height="54" rx="5" fill="#ffffff" stroke="#d9dce1"/>
+<text x="241.0" y="126.0" font-size="20" fill="#a3a8b0" text-anchor="middle" font-weight="normal">7</text>
+<rect x="268" y="92" width="46" height="54" rx="5" fill="#ffffff" stroke="#d9dce1"/>
+<text x="291.0" y="126.0" font-size="20" fill="#a3a8b0" text-anchor="middle" font-weight="normal">12</text>
+<rect x="318" y="92" width="46" height="54" rx="5" fill="#ffffff" stroke="#d9dce1"/>
+<text x="341.0" y="126.0" font-size="20" fill="#a3a8b0" text-anchor="middle" font-weight="normal">18</text>
+<rect x="368" y="92" width="46" height="54" rx="5" fill="#ffffff" stroke="#d9dce1"/>
+<text x="391.0" y="126.0" font-size="20" fill="#a3a8b0" text-anchor="middle" font-weight="normal">21</text>
+<rect x="418" y="92" width="46" height="54" rx="5" fill="#ffffff" stroke="#d9dce1"/>
+<text x="441.0" y="126.0" font-size="20" fill="#a3a8b0" text-anchor="middle" font-weight="normal">26</text>
+<rect x="468" y="92" width="46" height="54" rx="5" fill="#ffffff" stroke="#d9dce1"/>
+<text x="491.0" y="126.0" font-size="20" fill="#a3a8b0" text-anchor="middle" font-weight="normal">33</text>
+<rect x="518" y="92" width="46" height="54" rx="5" fill="#ffffff" stroke="#d9dce1"/>
+<text x="541.0" y="126.0" font-size="20" fill="#a3a8b0" text-anchor="middle" font-weight="normal">40</text>
+<rect x="568" y="92" width="46" height="54" rx="5" fill="#e4ebf7" stroke="#23478b"/>
+<text x="591.0" y="126.0" font-size="20" fill="#23262d" text-anchor="middle" font-weight="normal">47</text>
+<rect x="618" y="92" width="46" height="54" rx="5" fill="#e4ebf7" stroke="#23478b"/>
+<text x="641.0" y="126.0" font-size="20" fill="#23262d" text-anchor="middle" font-weight="normal">52</text>
+<rect x="668" y="92" width="46" height="54" rx="5" fill="#e4ebf7" stroke="#23478b"/>
+<text x="691.0" y="126.0" font-size="20" fill="#23262d" text-anchor="middle" font-weight="normal">58</text>
+<rect x="718" y="92" width="46" height="54" rx="5" fill="#b4532a" stroke="#b4532a"/>
+<text x="741.0" y="126.0" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="bold">64</text>
+<rect x="768" y="92" width="46" height="54" rx="5" fill="#e4ebf7" stroke="#23478b"/>
+<text x="791.0" y="126.0" font-size="20" fill="#23262d" text-anchor="middle" font-weight="normal">71</text>
+<rect x="818" y="92" width="46" height="54" rx="5" fill="#e4ebf7" stroke="#23478b"/>
+<text x="841.0" y="126.0" font-size="20" fill="#23262d" text-anchor="middle" font-weight="normal">79</text>
+<rect x="868" y="92" width="46" height="54" rx="5" fill="#e4ebf7" stroke="#23478b"/>
+<text x="891.0" y="126.0" font-size="20" fill="#23262d" text-anchor="middle" font-weight="normal">85</text>
+<text x="936" y="126" font-size="20" fill="#23262d" text-anchor="start" font-weight="normal">64 &gt; 58 → 왼쪽으로</text>
+<text x="0" y="212" font-size="20" fill="#23262d" text-anchor="start" font-weight="bold">3번째</text>
+<text x="74" y="212" font-size="18" fill="#5b606a" text-anchor="start" font-weight="normal">후보 3개</text>
+<rect x="168" y="178" width="46" height="54" rx="5" fill="#ffffff" stroke="#d9dce1"/>
+<text x="191.0" y="212.0" font-size="20" fill="#a3a8b0" text-anchor="middle" font-weight="normal">3</text>
+<rect x="218" y="178" width="46" height="54" rx="5" fill="#ffffff" stroke="#d9dce1"/>
+<text x="241.0" y="212.0" font-size="20" fill="#a3a8b0" text-anchor="middle" font-weight="normal">7</text>
+<rect x="268" y="178" width="46" height="54" rx="5" fill="#ffffff" stroke="#d9dce1"/>
+<text x="291.0" y="212.0" font-size="20" fill="#a3a8b0" text-anchor="middle" font-weight="normal">12</text>
+<rect x="318" y="178" width="46" height="54" rx="5" fill="#ffffff" stroke="#d9dce1"/>
+<text x="341.0" y="212.0" font-size="20" fill="#a3a8b0" text-anchor="middle" font-weight="normal">18</text>
+<rect x="368" y="178" width="46" height="54" rx="5" fill="#ffffff" stroke="#d9dce1"/>
+<text x="391.0" y="212.0" font-size="20" fill="#a3a8b0" text-anchor="middle" font-weight="normal">21</text>
+<rect x="418" y="178" width="46" height="54" rx="5" fill="#ffffff" stroke="#d9dce1"/>
+<text x="441.0" y="212.0" font-size="20" fill="#a3a8b0" text-anchor="middle" font-weight="normal">26</text>
+<rect x="468" y="178" width="46" height="54" rx="5" fill="#ffffff" stroke="#d9dce1"/>
+<text x="491.0" y="212.0" font-size="20" fill="#a3a8b0" text-anchor="middle" font-weight="normal">33</text>
+<rect x="518" y="178" width="46" height="54" rx="5" fill="#ffffff" stroke="#d9dce1"/>
+<text x="541.0" y="212.0" font-size="20" fill="#a3a8b0" text-anchor="middle" font-weight="normal">40</text>
+<rect x="568" y="178" width="46" height="54" rx="5" fill="#e4ebf7" stroke="#23478b"/>
+<text x="591.0" y="212.0" font-size="20" fill="#23262d" text-anchor="middle" font-weight="normal">47</text>
+<rect x="618" y="178" width="46" height="54" rx="5" fill="#b4532a" stroke="#b4532a"/>
+<text x="641.0" y="212.0" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="bold">52</text>
+<rect x="668" y="178" width="46" height="54" rx="5" fill="#e4ebf7" stroke="#23478b"/>
+<text x="691.0" y="212.0" font-size="20" fill="#23262d" text-anchor="middle" font-weight="normal">58</text>
+<rect x="718" y="178" width="46" height="54" rx="5" fill="#ffffff" stroke="#d9dce1"/>
+<text x="741.0" y="212.0" font-size="20" fill="#a3a8b0" text-anchor="middle" font-weight="normal">64</text>
+<rect x="768" y="178" width="46" height="54" rx="5" fill="#ffffff" stroke="#d9dce1"/>
+<text x="791.0" y="212.0" font-size="20" fill="#a3a8b0" text-anchor="middle" font-weight="normal">71</text>
+<rect x="818" y="178" width="46" height="54" rx="5" fill="#ffffff" stroke="#d9dce1"/>
+<text x="841.0" y="212.0" font-size="20" fill="#a3a8b0" text-anchor="middle" font-weight="normal">79</text>
+<rect x="868" y="178" width="46" height="54" rx="5" fill="#ffffff" stroke="#d9dce1"/>
+<text x="891.0" y="212.0" font-size="20" fill="#a3a8b0" text-anchor="middle" font-weight="normal">85</text>
+<text x="936" y="212" font-size="20" fill="#23262d" text-anchor="start" font-weight="normal">52 &lt; 58 → 오른쪽으로</text>
+<text x="0" y="298" font-size="20" fill="#23262d" text-anchor="start" font-weight="bold">4번째</text>
+<text x="74" y="298" font-size="18" fill="#5b606a" text-anchor="start" font-weight="normal">후보 1개</text>
+<rect x="168" y="264" width="46" height="54" rx="5" fill="#ffffff" stroke="#d9dce1"/>
+<text x="191.0" y="298.0" font-size="20" fill="#a3a8b0" text-anchor="middle" font-weight="normal">3</text>
+<rect x="218" y="264" width="46" height="54" rx="5" fill="#ffffff" stroke="#d9dce1"/>
+<text x="241.0" y="298.0" font-size="20" fill="#a3a8b0" text-anchor="middle" font-weight="normal">7</text>
+<rect x="268" y="264" width="46" height="54" rx="5" fill="#ffffff" stroke="#d9dce1"/>
+<text x="291.0" y="298.0" font-size="20" fill="#a3a8b0" text-anchor="middle" font-weight="normal">12</text>
+<rect x="318" y="264" width="46" height="54" rx="5" fill="#ffffff" stroke="#d9dce1"/>
+<text x="341.0" y="298.0" font-size="20" fill="#a3a8b0" text-anchor="middle" font-weight="normal">18</text>
+<rect x="368" y="264" width="46" height="54" rx="5" fill="#ffffff" stroke="#d9dce1"/>
+<text x="391.0" y="298.0" font-size="20" fill="#a3a8b0" text-anchor="middle" font-weight="normal">21</text>
+<rect x="418" y="264" width="46" height="54" rx="5" fill="#ffffff" stroke="#d9dce1"/>
+<text x="441.0" y="298.0" font-size="20" fill="#a3a8b0" text-anchor="middle" font-weight="normal">26</text>
+<rect x="468" y="264" width="46" height="54" rx="5" fill="#ffffff" stroke="#d9dce1"/>
+<text x="491.0" y="298.0" font-size="20" fill="#a3a8b0" text-anchor="middle" font-weight="normal">33</text>
+<rect x="518" y="264" width="46" height="54" rx="5" fill="#ffffff" stroke="#d9dce1"/>
+<text x="541.0" y="298.0" font-size="20" fill="#a3a8b0" text-anchor="middle" font-weight="normal">40</text>
+<rect x="568" y="264" width="46" height="54" rx="5" fill="#ffffff" stroke="#d9dce1"/>
+<text x="591.0" y="298.0" font-size="20" fill="#a3a8b0" text-anchor="middle" font-weight="normal">47</text>
+<rect x="618" y="264" width="46" height="54" rx="5" fill="#ffffff" stroke="#d9dce1"/>
+<text x="641.0" y="298.0" font-size="20" fill="#a3a8b0" text-anchor="middle" font-weight="normal">52</text>
+<rect x="668" y="264" width="46" height="54" rx="5" fill="#b4532a" stroke="#b4532a"/>
+<text x="691.0" y="298.0" font-size="20" fill="#ffffff" text-anchor="middle" font-weight="bold">58</text>
+<rect x="718" y="264" width="46" height="54" rx="5" fill="#ffffff" stroke="#d9dce1"/>
+<text x="741.0" y="298.0" font-size="20" fill="#a3a8b0" text-anchor="middle" font-weight="normal">64</text>
+<rect x="768" y="264" width="46" height="54" rx="5" fill="#ffffff" stroke="#d9dce1"/>
+<text x="791.0" y="298.0" font-size="20" fill="#a3a8b0" text-anchor="middle" font-weight="normal">71</text>
+<rect x="818" y="264" width="46" height="54" rx="5" fill="#ffffff" stroke="#d9dce1"/>
+<text x="841.0" y="298.0" font-size="20" fill="#a3a8b0" text-anchor="middle" font-weight="normal">79</text>
+<rect x="868" y="264" width="46" height="54" rx="5" fill="#ffffff" stroke="#d9dce1"/>
+<text x="891.0" y="298.0" font-size="20" fill="#a3a8b0" text-anchor="middle" font-weight="normal">85</text>
+<text x="936" y="298" font-size="20" fill="#b4532a" text-anchor="start" font-weight="bold">찾았다!</text>
+<rect x="168" y="374" width="24" height="24" rx="5" fill="#b4532a" stroke="#b4532a"/>
+<text x="202" y="393" font-size="18" fill="#23262d" text-anchor="start" font-weight="normal">지금 보는 가운데 값</text>
+<rect x="398" y="374" width="24" height="24" rx="5" fill="#e4ebf7" stroke="#23478b"/>
+<text x="432" y="393" font-size="18" fill="#23262d" text-anchor="start" font-weight="normal">남은 후보</text>
+<rect x="538" y="374" width="24" height="24" rx="5" fill="#ffffff" stroke="#d9dce1"/>
+<text x="572" y="393" font-size="18" fill="#23262d" text-anchor="start" font-weight="normal">버린 값</text>
+</svg>
